@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 
 
+## [0.1.3-alpha.1](https://github.com/smarter-sh/smarter-shopify/compare/v0.1.2...v0.1.3-alpha.1) (2026-12-05)
+
+### Bug Fixes
+
+* **embed:** load [@smarter](https://github.com/smarter).sh/ui-chat 1.1.13 ([17cc9ef](https://github.com/smarter-sh/smarter-shopify/commit/17cc9ef940e88b18b56a4783cb150d8ff4272c7a))
+* **release:** pin conventional-changelog-conventionalcommits to 9.3.1 ([b77f894](https://github.com/smarter-sh/smarter-shopify/commit/b77f894aca35166a24353461aeb72537091c2072)), closes [#28](https://github.com/smarter-sh/smarter-shopify/issues/28)
+
 ## [0.1.2](https://github.com/smarter-sh/smarter-shopify/compare/v0.1.1...v0.1.2) (2026-11-17)
 
 ### Bug Fixes
